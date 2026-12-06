@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "rootDir": "..",
+    "outDir": "dist",
+    "strict": true,
+    "noEmitOnError": true,
+    "skipLibCheck": true,
+    "rewriteRelativeImportExtensions": true,
+    "paths": { "yaml": ["./node_modules/yaml/dist/index.d.ts"] }
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}
